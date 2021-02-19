@@ -5,7 +5,9 @@ This will be a guide on how to use Ruins, tricks on how to produce advanced effe
 
 ### Commands
 **/parseruin**
+
 **/testruin**
+
 **/loadruin**
 
 ## Reading the Config
