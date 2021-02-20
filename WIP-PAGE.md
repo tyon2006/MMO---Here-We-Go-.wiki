@@ -2,7 +2,8 @@
 This will be a guide on how to use Ruins, tricks on how to produce advanced effects, and other general tools needed by the MMO - Let's Go! modpack team. This is **not** an official guide from the Ruins mod makers. It is an unofficial document made from observations, experimentation, and other documentation for use by MMO - Let's Go! If you find this guide useful, however, that's great!
 
 ## Ruin-Making 101
-A quick-and-dirty guide to using Ruins to parse a config file by reading an in-world structure can be found in this video by AtomicStryker, the mod's current maintainer. 
+A quick-and-dirty guide to using Ruins to parse a config file by reading an in-world structure can be found in this video by AtomicStryker, the mod's current maintainer.
+
 https://www.youtube.com/watch?v=E9cNolY_LsQ
 
 ### Commands
