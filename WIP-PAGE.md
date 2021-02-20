@@ -12,3 +12,7 @@ This will be a guide on how to use Ruins, tricks on how to produce advanced effe
 
 ### Reading the Config
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
+
+### Command Blocks in Ruins
+
+**The RUINSTRIGGER Command Block Command**
