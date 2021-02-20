@@ -6,7 +6,7 @@ A quick-and-dirty guide to using Ruins to parse a config file by reading an in-w
 
 https://www.youtube.com/watch?v=E9cNolY_LsQ
 
-For those who are more lexically-oriented, I will be more or less reproducing the content of the video below.
+For those who are more lexically-oriented, the content of the video will be more or less reproduced below.
 
 ### Commands
 **/parseruin**
