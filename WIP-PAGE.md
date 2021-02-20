@@ -15,4 +15,4 @@ With much praise to the Ruins modding team, the config files for individual ruin
 
 ### Command Blocks in Ruins
 
-**The RUINSTRIGGER Command Block Command**
+**RUINSTRIGGER**
