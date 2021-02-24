@@ -16,7 +16,9 @@ Syntax:
 
 After entering this command, break any block in the desired structure's base plate and the template parser will scan all contiguous blocks in the structure attached to the plate and generate a template configuration file with X and Z dimensions spanning the length of the base plate, and Y dimension extending upward until no further non-air contiguous blocks are found. The Y-layer on which the initial base plate is laid will not be included in the template. 
 
-_Notes:_ you must break a block at the lowest level of any included base plate material to generate the template file correctly.
+_Notes:_ breaking a block after this command is used will cause the broken block to be immediately replaced as the template file is parsed. This command can be triggered by breaking the block in both Creative (1) and Survival (0) game modes, but it is recommended to do so in Creative.
+
+You must break a block at the lowest level of any included base plate material to generate the template file correctly.
 
 If you parse a ruin using the same file name as a template already present in the _templateparser_ folder, the old configuration will be completely overwritten by the newly parsed ruin template file.
 
