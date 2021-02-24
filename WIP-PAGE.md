@@ -53,27 +53,49 @@ You can only call a ruin to be tested if the file resides in the _templateparser
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
 
 **requiredMods=**
-Criterion expression specifying mods (by ID) required to load the template. This string may include plus (signifying AND), minus (signifying AND NOT), comma (signifying OR), and parentheses (for pairing expressions). all required mods listed must be present; no prohibited mods may be.
 
+Default: [blank]
 
+Criterion expression specifying mods (by ID) required to load the template. This string may include plus (+ signifying AND), minus (- signifying AND NOT, which prohibits a mod), comma (, signifying OR), and parentheses ( () for pairing expressions). All required mods listed must be present; no prohibited mods may be.
 
-likelihood this template will be chosen relative to all others
-e.g., a weight=6 template is chosen 3X as often as one with weight=2
-**weight=1**
+Mods in this expression are called by their mod ID. If you are unsure of what a desired mod's ID is, you may find it in the modInfo file located in the primary directory of a mod's .jar file. Simply view the .jar file in a file compression/extraction program such as 7Zip, extract a copy of the modInfo file, and view it in a text editor such as Notepad or Notepad++.
 
-list of dimensions in which this template may spawn, even if generic
-one or more dimension names, separated by commas (blank = all)
+**weight=**
+
+Default: 1
+
+Weight, like in most cases, represents the likelihood this template will be chosen relative to all other templates qualified to spawn in a given set of conditions. When a ruin is called to spawn, Ruins will collect all ruins available for spawning in the selected location (according to filters such as biome and dimension), tally their weights, and then select from that weighted list. The higher a ruin's weight, the more likely it is to be chosen.
+
 **dimensionsToSpawnIn=**
 
-list of other biomes in which this template may spawn
-biome corresponding to directory is always assumed, listed or not
-generic templates should leave this list empty
+Default: [blank]
+
+A list of dimensions in which this template may spawn. This configuration is obeyed even if the template file is stored in the _generic_ folder. This may consist of a list of none, one, or more dimension names separated by commas. If no dimension is specified, the ruin is eligible to spawn in any dimension.
+
+Dimensions in this list are called by name, not dimension ID number. It can be tricky to acquire the names of dimensions. A list of the dimensions used in MMO - Let's Go! is provided below.
+
+- overworld (ID 0)
+- the_end (ID 1)
+- the_nether (ID -1)
+- EREBUS (ID 66)
+- midnight (ID -66)
+- the_aether (ID 3)
+
 **biomesToSpawnIn=**
 
-criterion expression specifying types of biome where template spawns
-this is in addition to those explicitly listed as biomesToSpawnIn
-generic templates should leave this list empty
+Default: [blank]
+
+An explicit list of biomes in which this template may spawn, separated by commas. The biome corresponding to the directory in which a template file is stored is always assumed to be included in this string, whether listed or not. Generic templates (those stored in the _generic_ directory) should leave this list empty. If this list is left blank, the ruin will be eligible to spawn in only the biome in whose directory it is stored (if specified) or it will be eligible to spawn in all biomes (if stored in the _generic_ directory).
+
+Biomes in this list are called by internal name, not by ID number nor localized name. Fortunately, Ruins automatically generates an empty directory for all registered biomes, named with the internal name of the registered biome, making these easy to acquire.
+
 **biomeTypesToSpawnIn=**
+
+Default: [blank]
+
+A criterion expression specifying biomes where the template may spawn by TYPE. This list is used in addition to those explicitly listed under **biomesToSpawnIn**. Generic templates should leave this list empty. If this list is left empty, the ruin will be eligible to spawn in accordance with the same parameters as noted under **biomesToSpawnIn**.
+
+Biome TYPES are loosely-associated categories under which all biomes are catalogued. They are determined by Minecraft's base code.
 
 list of biomes in which this template may not spawn
 takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
