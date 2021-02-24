@@ -11,6 +11,12 @@ For those who are more lexically-oriented, the content of the video will be more
 ### Commands
 **/parseruin**
 
+Syntax:
+/parseruin [desired_file_name]
+
+After entering this command, break any block in the desired structure's base plate and the template parser will scan all contiguous blocks in the structure attached to the plate and generate a template configuration file with X and Z dimensions spanning the length of the base plate, and Y dimension extending upward until no further non-air contiguous blocks are found. The Y-layer on which the initial base plate is laid will not be included in the template. _Note:_ you must break a block at the lowest level of any included base plate material to generate the template correctly.
+By default, the base plate material and any air blocks found within the scanned zone will be set to Rule 0 in the template and spawn as air when the ruin is generated.
+
 **/testruin**
 
 ### Reading the Config
