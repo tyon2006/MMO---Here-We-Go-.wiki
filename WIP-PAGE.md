@@ -23,7 +23,7 @@ By default, the base plate material and any air blocks found within the scanned 
 **/testruin**
 
 Syntax:
-/testruin [desired_template_name] [OPT: rotation -270|-180|-90|90|180|270]
+/testruin [desired_file_name] [OPT: rotation -270|-180|-90|90|180|270]
 
 When you enter this command, the ruin found in the entered template filename will be spawned centered on your player location in-world. You may specify a rotation value, entered as an integer argument in the command (in an increment of 90 degrees negative or positive) to spawn a rotated version of the ruin. Doing so will automatically reorient any blocks in the ruin which use the stair meta-ID system for determining alternate orientations. Otherwise, blocks will remain in their previous orientations, simply juxtaposed to a new relative, rotated position in the ruin.
 
