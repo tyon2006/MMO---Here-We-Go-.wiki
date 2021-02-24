@@ -85,7 +85,7 @@ Dimensions in this list are called by name, not dimension ID number. It can be t
 
 Default: [blank]
 
-An explicit list of biomes in which this template may spawn, separated by commas. The biome corresponding to the directory in which a template file is stored is always assumed to be included in this string, whether listed or not. Generic templates (those stored in the _generic_ directory) should leave this list empty. If this list is left blank, the ruin will be eligible to spawn in only the biome in whose directory it is stored (if specified) or it will be eligible to spawn in all biomes (if stored in the _generic_ directory).
+An explicit whitelist of biomes in which this template may spawn, separated by commas. The biome corresponding to the directory in which a template file is stored is always assumed to be included in this string, whether listed or not. Generic templates (those stored in the _generic_ directory) should leave this list empty. If this list is left blank, the ruin will be eligible to spawn in only the biome in whose directory it is stored (if specified) or it will be eligible to spawn in all biomes (if stored in the _generic_ directory).
 
 Biomes in this list are called by internal name, not by ID number nor localized name. Fortunately, Ruins automatically generates an empty directory for all registered biomes, named with the internal name of the registered biome, making these easy to acquire.
 
@@ -95,12 +95,47 @@ Default: [blank]
 
 A criterion expression specifying biomes where the template may spawn by TYPE. This list is used in addition to those explicitly listed under **biomesToSpawnIn**. Generic templates should leave this list empty. If this list is left empty, the ruin will be eligible to spawn in accordance with the same parameters as noted under **biomesToSpawnIn**.
 
-Biome TYPES are loosely-associated categories under which all biomes are catalogued. They are determined by Minecraft's base code.
+Biome TYPES are loosely-associated categories under which all biomes are catalogued. They are usually determined by Minecraft's base code. A list of biome types used by MMO - Let's Go! is given below.
 
-list of biomes in which this template may not spawn
-takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
-should be empty if biomeTypesToSpawnIn is empty
+- forest
+- wasteland
+- cold
+- dead
+- hot
+- mountain
+- coniferous
+- mesa
+- savanna
+- rare
+- plains
+- end
+- mushroom
+- snowy
+- nether
+- void
+- wet
+- dry
+- swamp
+- lush
+- water
+- dense
+- spooky
+- magical
+- ocean
+- sparse
+- beach
+- sandy
+- hills
+- river
+- jungle
+
 **biomesToNotSpawnIn=**
+
+Default: [blank]
+
+An explicit blacklist of biomes in which this template may not spawn. This list takes precedence over **biomeTypesToSpawnIn**, but _not_ over **biomesToSpawnIn**, so use _either_ the whitelist (**biomesToSpawnIn**) or the blacklist (**biomesToNotSpawnIn**) method, not both. This entry should also be empty if **biomeTypesToSpawnIn** is empty.
+
+Like **biomesToSpawnIn**, this entry uses biomes by internal name. See **biomesToSpawnIn** for details on finding these.
 
 depth template is pushed down into the surface when built
 offset is min/max range of random additional bury depth
