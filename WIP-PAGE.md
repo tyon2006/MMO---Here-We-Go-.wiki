@@ -29,6 +29,8 @@ When you enter this command, the ruin found in the entered template filename wil
 
 _Note:_ after using the **/parseruin** command to create a template, you may then immediately use the **/testruin** command with no additional arguments to spawn the saved ruin once. Thereafter, any further uses of **/parseruin** require the input of the desired ruin's filename.
 
+You can only call a ruin to be tested if the file resides in the _templateparser_ folder, located in config/ruins_config. Thus, any ruins configuration you are actively working on should be kept in this folder until it is complete and ready to be assigned to another folder.
+
 ### Reading the Config
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
 
