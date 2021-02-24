@@ -52,7 +52,7 @@ You can only call a ruin to be tested if the file resides in the _templateparser
 ### Reading the Config
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
 
-##Refining Ruins
+## Refining Ruins
 
 ### Command Blocks in Ruins
 
