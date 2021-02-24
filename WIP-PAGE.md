@@ -18,7 +18,7 @@ On top of the base plate, build whatever you like! You can use any modded blocks
 
 3. Use the **/parseruin** command to make your template!
 
-Simply type **/parseruin** and the name of your new structure to save it as a template! Then, to complete the process, break any block in the base plate at the lowest point of the structure. Congratulations, you have created a raw ruin template file! Remember, any blocks in the entire structure that were made from the base plate's material will not be included in the final structure.
+Simply type **/parseruin** and the name of your new structure to save it as a template! Then, to complete the process, break any block in the base plate at the lowest point of the structure. Congratulations, you have created a raw ruin template file! Remember, any blocks in the entire structure that were made from the base plate's material will not be included in the final ruin.
 
 We'll talk about advanced techniques in the **Refining Ruins** section.
 
@@ -51,6 +51,8 @@ You can only call a ruin to be tested if the file resides in the _templateparser
 
 ### Reading the Config
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
+
+##Refining Ruins
 
 ### Command Blocks in Ruins
 
