@@ -16,7 +16,9 @@ Syntax:
 
 After entering this command, break any block in the desired structure's base plate and the template parser will scan all contiguous blocks in the structure attached to the plate and generate a template configuration file with X and Z dimensions spanning the length of the base plate, and Y dimension extending upward until no further non-air contiguous blocks are found. The Y-layer on which the initial base plate is laid will not be included in the template. 
 
-_Note:_ you must break a block at the lowest level of any included base plate material to generate the template correctly.
+_Notes:_ you must break a block at the lowest level of any included base plate material to generate the template correctly.
+
+If you parse a ruin using the same file name as a template already present in the _templateparser_ folder, the old configuration will be completely overwritten by the newly parsed ruin file.
 
 By default, the base plate material and any air blocks found within the scanned zone will be set to Rule 0 in the template and spawn as air when the ruin is generated.
 
@@ -27,7 +29,7 @@ Syntax:
 
 When you enter this command, the ruin found in the entered template filename will be spawned centered on your player location in-world. You may specify a rotation value, entered as an integer argument in the command (signified with an Integer value 0 to 3) to spawn a rotated version of the ruin. Doing so will automatically reorient any blocks in the ruin which use the stair meta-ID system for determining alternate orientations. Otherwise, blocks will remain in their previous orientations, simply juxtaposed to a new relative, rotated position in the ruin.
 
-_Note:_ after using the **/parseruin** command to create a template, you may then immediately use the **/testruin** command with no additional arguments to spawn the saved ruin once. Thereafter, any further uses of **/parseruin** require the input of the desired ruin's filename.
+_Notes:_ after using the **/parseruin** command to create a template, you may then immediately use the **/testruin** command with no additional arguments to spawn the saved ruin once. Thereafter, any further uses of **/parseruin** require the input of the desired ruin's file name.
 
 You can only call a ruin to be tested if the file resides in the _templateparser_ folder, located in config/ruins_config. Thus, any ruins configuration you are actively working on should be kept in this folder until it is complete and ready to be assigned to another folder.
 
