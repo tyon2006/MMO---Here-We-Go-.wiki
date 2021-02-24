@@ -137,10 +137,15 @@ An explicit blacklist of biomes in which this template may not spawn. This list 
 
 Like **biomesToSpawnIn**, this entry uses biomes by internal name. See **biomesToSpawnIn** for details on finding these.
 
-depth template is pushed down into the surface when built
-offset is min/max range of random additional bury depth
-**embed_into_distance=0**
+**embed_into_distance=**
+
+Default: 0
+
+The depth which template is pushed down into the surface when spawned. This embedding is relative to the Y-height at which the structure would have otherwise spawned. Used in clever combination with the preserve blocks rule, you can create dungeons embedded deep below the surface. This is an inverted value Integer; negative values will yield a shift in the positive Y direction (up). Positive values will yield a shift in the negative Y direction (down).
+
 **random_height_offset=0,0**
+
+offset is min/max range of random additional bury depth
 
 whitelist/blacklist of block types on which template may be built
 specify one, not both; leave the other empty (both empty = allow all)
