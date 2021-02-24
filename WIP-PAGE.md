@@ -14,10 +14,20 @@ For those who are more lexically-oriented, the content of the video will be more
 Syntax:
 /parseruin [desired_file_name]
 
-After entering this command, break any block in the desired structure's base plate and the template parser will scan all contiguous blocks in the structure attached to the plate and generate a template configuration file with X and Z dimensions spanning the length of the base plate, and Y dimension extending upward until no further non-air contiguous blocks are found. The Y-layer on which the initial base plate is laid will not be included in the template. _Note:_ you must break a block at the lowest level of any included base plate material to generate the template correctly.
+After entering this command, break any block in the desired structure's base plate and the template parser will scan all contiguous blocks in the structure attached to the plate and generate a template configuration file with X and Z dimensions spanning the length of the base plate, and Y dimension extending upward until no further non-air contiguous blocks are found. The Y-layer on which the initial base plate is laid will not be included in the template. 
+
+_Note:_ you must break a block at the lowest level of any included base plate material to generate the template correctly.
+
 By default, the base plate material and any air blocks found within the scanned zone will be set to Rule 0 in the template and spawn as air when the ruin is generated.
 
 **/testruin**
+
+Syntax:
+/testruin [desired_template_name] [OPT: rotation -270|-180|-90|90|180|270]
+
+When you enter this command, the ruin found in the entered template filename will be spawned centered on your player location in-world. You may specify a rotation value, entered as an integer argument in the command (in an increment of 90 degrees negative or positive) to spawn a rotated version of the ruin. Doing so will automatically reorient any blocks in the ruin which use the stair meta-ID system for determining alternate orientations. Otherwise, blocks will remain in their previous orientations, simply juxtaposed to a new relative, rotated position in the ruin.
+
+_Note:_ after using the **/parseruin** command to create a template, you may then immediately use the **/testruin** command with no additional arguments to spawn the saved ruin once. Thereafter, any further uses of **/parseruin** require the input of the desired ruin's filename.
 
 ### Reading the Config
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
