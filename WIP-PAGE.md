@@ -43,7 +43,7 @@ By default, the base plate material and any air blocks found within the scanned 
 **Syntax:**
 /testruin [desired_file_name] [OPT: rotation 0|1|2|3]
 
-When you enter this command, the ruin found in the entered template filename will be spawned centered on your player location in-world. You may specify a rotation value, entered as an integer argument in the command (signified with an Integer value 0 to 3) to spawn a rotated version of the ruin. Doing so will automatically reorient any blocks in the ruin which use the stair meta-ID system for determining alternate orientations. Otherwise, blocks will remain in their previous orientations, simply juxtaposed to a new relative, rotated position in the ruin.
+When you enter this command, the ruin found in the entered template filename will be spawned centered on your player location in-world. You may specify a rotation value, entered as an integer argument in the command (signified with an Integer value 0 to 3) to spawn a rotated version of the ruin, where 0 is the default orientation and the consecutive numbers turn the ruin clockwise in 90-degree increments. Doing so will automatically reorient any blocks in the ruin which use the stair meta-ID system for determining alternate orientations. Otherwise, blocks will remain in their previous orientations, simply juxtaposed to a new relative, rotated position in the ruin.
 
 _Notes:_ after using the **/parseruin** command to create a template, you may then immediately use the **/testruin** command with no additional arguments to spawn the saved ruin once. Thereafter, any further uses of **/parseruin** require the input of the desired ruin's file name.
 
@@ -51,6 +51,78 @@ You can only call a ruin to be tested if the file resides in the _templateparser
 
 ### Reading the Config
 With much praise to the Ruins modding team, the config files for individual ruins is incredibly legible, and doesn't bear much explaining. Much of what you see here is just an iteration of the information the config file itself will already give you, with clarifications where necessary. 
+
+**requiredMods=**
+Criterion expression specifying mods (by ID) required to load the template. This string may include plus (signifying AND), minus (signifying AND NOT), comma (signifying OR), and parentheses (for pairing expressions). all required mods listed must be present; no prohibited mods may be.
+
+
+
+likelihood this template will be chosen relative to all others
+e.g., a weight=6 template is chosen 3X as often as one with weight=2
+**weight=1**
+
+list of dimensions in which this template may spawn, even if generic
+one or more dimension names, separated by commas (blank = all)
+**dimensionsToSpawnIn=**
+
+list of other biomes in which this template may spawn
+biome corresponding to directory is always assumed, listed or not
+generic templates should leave this list empty
+**biomesToSpawnIn=**
+
+criterion expression specifying types of biome where template spawns
+this is in addition to those explicitly listed as biomesToSpawnIn
+generic templates should leave this list empty
+**biomeTypesToSpawnIn=**
+
+list of biomes in which this template may not spawn
+takes precedence over biomeTypesToSpawnIn, but NOT biomesToSpawnIn
+should be empty if biomeTypesToSpawnIn is empty
+**biomesToNotSpawnIn=**
+
+depth template is pushed down into the surface when built
+offset is min/max range of random additional bury depth
+**embed_into_distance=0**
+**random_height_offset=0,0**
+
+whitelist/blacklist of block types on which template may be built
+specify one, not both; leave the other empty (both empty = allow all)
+**acceptable_target_blocks=**
+**unacceptable_target_blocks=flowing_water,water,flowing_lava,lava**
+
+size of template (#layers, #rows per layer, #blocks per row)
+**dimensions=2,1,1**
+
+#max number of missing blocks allowed in surface beneath template
+**allowable_overhang=0**
+
+depth/height limit affected by terrain leveling
+also maximum bumpiness tolerated in surface beneath template
+**max_leveling=2**
+
+padding applied to all sides of template horizontal footprint
+expands area affected by terrain leveling (-1 = no leveling)
+**leveling_buffer=0**
+
+do not rotate template randomly when built (1 = no rotation)
+**preventRotation=0**
+
+treat water/lava blocks as air and protect them from rule0 (1 = yes)
+**preserve_water=0**
+**preserve_lava=0**
+
+minimum distance this template must have from instances of itself
+**uniqueMinDistance=0**
+
+min/max distances this template can be from world spawn (0 = no limit)
+only applies to overworld--i.e., dimension 0
+**spawnMinDistance=0**
+**spawnMaxDistance=0**
+
+other template built nearby whenever this one is
+syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
+may be used more than once to specify multiple neighbors
+**adjoining_template=**
 
 ## Refining Ruins
 
