@@ -208,6 +208,8 @@ Default: 0
 
 By default, Ruins will attempt to randomly rotate any ruin spawned to improve variation of templates. This entry is a boolean toggle to disable rotating the template randomly when spawned, when set to a value of 1.
 
+Some structures may be composed of blocks that cannot effectively be rotated with this method, as only blocks that use the standard stair orientation metadata set will rotate correctly with this randomization. In these cases, it is advised to create four separate versions of the structure, rotated manually with the broken pieces corrected, and to spawn them using command blocks (see **Refining Ruins** for details).
+
 **preserve_water=**
 
 Default: 0
