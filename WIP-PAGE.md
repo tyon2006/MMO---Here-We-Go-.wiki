@@ -166,11 +166,19 @@ Metadata is specified in the normal format as well. Omitting a metadata value wi
 
 Note: you may only specify one list type between **acceptable_target_blocks** and **unacceptable_target_block**, not both. Whichever you use, leave the other empty. If both entries are empty, the ruin will be eligible to spawn on any block.
 
-**dimensions=2,1,1**
+**dimensions=**
 
+Default: [derived from parsed ruin]
 
-#max number of missing blocks allowed in surface beneath template
-**allowable_overhang=0**
+The over all size of template ruin. The values, in order, represent the number of layers (Y-axis), the number of rows per layer (X-axis), and the number of columns, or blocks per row (Z-axis). You will not generally need to change this value if you are parsing your ruins with the minimum-sized base plate possible (see **Refining Ruins** for details).
+
+**allowable_overhang=**
+
+Default: 0
+
+The maximum number of missing (air) blocks allowed in surface beneath the template's prospective spawn location. This value helps reduce the chances of having a ruin spawn in an otherwise invalid location (such as having a dungeon spawn on top of a tree) by setting a hard limit to how much "foundation" can be missing under a ruin. When spawning, if a ruin is selected and the spawn site fails this check, it will be discarded and attempt with a different ruin. If the site is not eligible for any qualified ruin, no ruin is generated. In general, a ruin by default will only spawn in a place where there is ground under the entirety of the structure.
+
+Setting this value to -1 disables this check.
 
 depth/height limit affected by terrain leveling
 also maximum bumpiness tolerated in surface beneath template
