@@ -180,23 +180,51 @@ The maximum number of missing (air) blocks allowed in surface beneath the templa
 
 Setting this value to -1 disables this check.
 
-depth/height limit affected by terrain leveling
-also maximum bumpiness tolerated in surface beneath template
-**max_leveling=2**
+**max_leveling=**
 
-padding applied to all sides of template horizontal footprint
-expands area affected by terrain leveling (-1 = no leveling)
-**leveling_buffer=0**
+Default: 2
 
-do not rotate template randomly when built (1 = no rotation)
-**preventRotation=0**
+The depth/height limit affected by the terrain leveling feature. Doubles as the maximum bumpiness tolerated in surface beneath template.
 
-treat water/lava blocks as air and protect them from rule0 (1 = yes)
-**preserve_water=0**
-**preserve_lava=0**
+The terrain leveling feature seeks to smooth out the ground around a ruin to improve accessibility and give the ruin flush terrain with its spawn height. This number indicates the depth and max height at which this leveling takes place relative to the ruin's bottom-most layer. _This flattening is done relative to the base plate's dimensions, not the ruin's actual dimensions which means it always results in a rectangular divot around the ruin if left active._
 
-minimum distance this template must have from instances of itself
-**uniqueMinDistance=0**
+Setting this value to -1 disables this feature.
+
+_Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins **for more details.
+
+**leveling_buffer=**
+
+Default: 0
+
+This number indicates as the width out to which the flattening implemented by **max_leveling** occurs. _This occurs in a radius relative to the base plate dimensions of the ruin, regardless of the ruin's actual dimensions which means it always results in a rectangular divot around the ruin if left active._
+
+Setting this value to -1 disables this feature.
+
+_Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins **for more details.
+
+**preventRotation=**
+
+Default: 0
+
+By default, Ruins will attempt to randomly rotate any ruin spawned to improve variation of templates. This entry is a boolean toggle to disable rotating the template randomly when spawned, when set to a value of 1.
+
+**preserve_water=**
+
+Default: 0
+
+This setting is a boolean toggle that treats water blocks as air and protects them from rule0 when set to a value of 1. If this entry is not set to 1, all instances of water in the ruin template will be set to rule0 and be converted to air blocks in the template.
+
+**preserve_lava=**
+
+Default: 0
+
+This setting is a boolean toggle that treats lava blocks as air and protects them from rule0 when set to a value of 1. If this entry is not set to 1, all instances of lava in the ruin template will be set to rule0 and be converted to air blocks in the template.
+
+**uniqueMinDistance=**
+
+Default: 0
+
+The minimum distance (in chunks?) that this template must have from instances of itself in order to spawn.
 
 min/max distances this template can be from world spawn (0 = no limit)
 only applies to overworld--i.e., dimension 0
