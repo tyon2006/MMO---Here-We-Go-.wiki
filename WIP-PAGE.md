@@ -143,6 +143,8 @@ Default: 0
 
 The depth which template is pushed down into the surface when spawned. This embedding is relative to the Y-height at which the structure would have otherwise spawned. Used in clever combination with the preserve blocks rule, you can create dungeons embedded deep below the surface. This is an inverted value Integer; negative values will yield a shift in the positive Y direction (up). Positive values will yield a shift in the negative Y direction (down).
 
+If your ruin has a "grass layer" and/or dirt layers, you will likely want to set this number equal to 1 plus the number of layers below the grass layer.
+
 **random_height_offset=**
 
 Default: 0,0
@@ -164,8 +166,8 @@ Metadata is specified in the normal format as well. Omitting a metadata value wi
 
 Note: you may only specify one list type between **acceptable_target_blocks** and **unacceptable_target_block**, not both. Whichever you use, leave the other empty. If both entries are empty, the ruin will be eligible to spawn on any block.
 
-size of template (#layers, #rows per layer, #blocks per row)
 **dimensions=2,1,1**
+
 
 #max number of missing blocks allowed in surface beneath template
 **allowable_overhang=0**
