@@ -200,7 +200,7 @@ This number indicates as the width out to which the flattening implemented by **
 
 Setting this value to -1 disables this feature.
 
-_Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins **for more details.
+_Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins** for more details.
 
 **preventRotation=**
 
