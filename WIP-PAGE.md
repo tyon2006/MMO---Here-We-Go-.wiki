@@ -143,14 +143,26 @@ Default: 0
 
 The depth which template is pushed down into the surface when spawned. This embedding is relative to the Y-height at which the structure would have otherwise spawned. Used in clever combination with the preserve blocks rule, you can create dungeons embedded deep below the surface. This is an inverted value Integer; negative values will yield a shift in the positive Y direction (up). Positive values will yield a shift in the negative Y direction (down).
 
-**random_height_offset=0,0**
+**random_height_offset=**
 
-offset is min/max range of random additional bury depth
+Default: 0,0
 
-whitelist/blacklist of block types on which template may be built
-specify one, not both; leave the other empty (both empty = allow all)
+Random height offset is an Integer pair, separated by a comma that designates the min and max range of randomized additional embed depth on the Y axis. This is a modifier to the value of **embed_into_distance** randomly selected within the range and added during ruin generation. This applies individually for each ruin of the type spawned.
+
 **acceptable_target_blocks=**
-**unacceptable_target_blocks=flowing_water,water,flowing_lava,lava**
+
+Default: [blank]
+
+An explicit whitelist of block types on which the template may be spawned separated by commas. This list uses unlocalized names, including the mod ID, except for base Minecraft blocks, which may omit the mod ID (minecraft:stone for instance can be called instead stone). Metadata is specified in the normal format as well. Omitting a metadata value will flag all blocks of the listed name for inclusion on the list.
+
+**unacceptable_target_blocks=**
+
+Default: flowing_water,water,flowing_lava,lava
+
+An explicit whitelist of block types on which the template may be spawned separated by commas. This list uses unlocalized names, including the mod ID, except for base Minecraft blocks, which may omit the mod ID (minecraft:stone for instance can be called instead stone).
+Metadata is specified in the normal format as well. Omitting a metadata value will flag all blocks of the listed name for inclusion on the list.
+
+Note: you may only specify one list type between **acceptable_target_blocks** and **unacceptable_target_block**, not both. Whichever you use, leave the other empty. If both entries are empty, the ruin will be eligible to spawn on any block.
 
 size of template (#layers, #rows per layer, #blocks per row)
 **dimensions=2,1,1**
