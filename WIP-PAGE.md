@@ -246,7 +246,7 @@ Setting this value to 0 disables the limit.
 
 Default: [blank]
 
-Syntax: [ruin_template_file_name];[relative X coord];[max allowed Y difference];[relative Z coord];[[% chance to spawn]] 
+Syntax: [ruin_template_file_name];[relative X coord];[max allowed Y difference];[relative Z coord];[ [% chance to spawn] ] 
 
 Designates and locates other templates to be built nearby whenever this ruin spawns. This entry may be used to spawn clusters of related ruins with this ruin as the central locus for the set, or to create multi-part ruins that procedurally generate.
 
