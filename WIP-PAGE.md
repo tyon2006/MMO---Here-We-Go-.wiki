@@ -188,7 +188,7 @@ The depth/height limit affected by the terrain leveling feature. Doubles as the 
 
 The terrain leveling feature seeks to smooth out the ground around a ruin to improve accessibility and give the ruin flush terrain with its spawn height. This number indicates the depth and max height at which this leveling takes place relative to the ruin's bottom-most layer. _This flattening is done relative to the base plate's dimensions, not the ruin's actual dimensions which means it always results in a rectangular divot around the ruin if left active._
 
-Setting this value to -1 disables this feature.
+Setting this value to 0 disables this feature.
 
 _Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins **for more details.
 
