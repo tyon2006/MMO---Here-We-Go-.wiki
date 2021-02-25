@@ -226,15 +226,33 @@ Default: 0
 
 The minimum distance (in chunks?) that this template must have from instances of itself in order to spawn.
 
-min/max distances this template can be from world spawn (0 = no limit)
-only applies to overworld--i.e., dimension 0
-**spawnMinDistance=0**
-**spawnMaxDistance=0**
+**spawnMinDistance=**
 
-other template built nearby whenever this one is
-syntax: <name>;<relativeX>;<maxYdifference>;<relativeZ>[;<chance>]
-may be used more than once to specify multiple neighbors
+Default: 0
+
+The minimum distance from world spawn that this structure may spawn. Applies only to instances of the structure spawned in the overworld dimension (ID 0).
+
+Setting this value to 0 disables the limit.
+
+**spawnMaxDistance=**
+
+Default: 0
+
+The maximum distance from world spawn that this structure may spawn. Applies only to instances of the structure spawned in the overworld dimension (ID 0).
+
+Setting this value to 0 disables the limit.
+
 **adjoining_template=**
+
+Default: [blank]
+
+Syntax: [ruin_template_file_name];[relative X coord];[max allowed Y difference];[relative Z coord];[[% chance to spawn]] 
+
+Designates and locates other templates to be built nearby whenever this ruin spawns. This entry may be used to spawn clusters of related ruins with this ruin as the central locus for the set, or to create multi-part ruins that procedurally generate.
+
+_Notes:_ the % chance to spawn argument must be contained in [] (unlike all other arguments in this guide).
+
+This entry may be iterated more than once to specify multiple neighbors.
 
 ## Refining Ruins
 
