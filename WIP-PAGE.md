@@ -70,7 +70,7 @@ Weight, like in most cases, represents the likelihood this template will be chos
 
 Default: [blank]
 
-A list of dimensions in which this template may spawn, separated by commas. This configuration is obeyed even if the template file is stored in the _generic_ folder. This may consist of a list of none, one, or more dimension names separated by commas. If no dimension is specified, the ruin is eligible to spawn in any dimension.
+A list of dimensions in which this template may spawn. This configuration is obeyed even if the template file is stored in the _generic_ folder. This may consist of a list of none, one, or more dimension names separated by commas. If no dimension is specified, the ruin is eligible to spawn in any dimension.
 
 Dimensions in this list are called by name, not dimension ID number. It can be tricky to acquire the names of dimensions. A list of the dimensions used in MMO - Let's Go! is provided below.
 
