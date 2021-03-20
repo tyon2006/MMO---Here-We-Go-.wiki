@@ -16,7 +16,7 @@ The main body of a quest's content should include the following general componen
 When writing quest content, the following text conventions apply.
 
 * Capitalize all quest names, mob names, mod names, item names, block names, dimension names, biome names, and NPC names; when referring to mobs by a category (all zombies as opposed to the Zombie mob), do not capitalize the category name.
-* Write all quest names, mob names, mod names, item names, block names, dimension names, biome names, and NPC names in **bold font face**.
+* Avoid using **bold font face**.
 * Color all instances of "MMO - Let's Go" in **green**.
 * Color all mod names in **yellow**.
 * Color all mob names in **red**.
