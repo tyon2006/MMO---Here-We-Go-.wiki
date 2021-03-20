@@ -25,3 +25,13 @@ When writing quest content, the following text conventions apply.
 * Color all item and block names in **blue**.
 * Write critical suggestion text in _italic font face_.
 * Write references to quest names in underlined font face.
+
+## Quest Types
+
+Quests come in a variety of types as listed below.
+
+- Informational
+- Collection
+- Extermination
+- Dungeon
+- Story
