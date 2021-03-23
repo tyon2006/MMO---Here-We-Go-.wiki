@@ -1,3 +1,7 @@
+[How to Use Ruins to Generate Clean Structures](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#how-to-use-ruins-to-generate-clean-structures)
+  
+***
+
 # How to Use Ruins to Generate Clean Structures
 This will be a guide on how to use Ruins, tricks on how to produce advanced effects, and other general tools needed by the MMO - Let's Go! modpack team. This is **not** an official guide from the Ruins mod makers. It is an unofficial document made from observations, experimentation, and other documentation for use by MMO - Let's Go! If you find this guide useful, however, that's great!
 
