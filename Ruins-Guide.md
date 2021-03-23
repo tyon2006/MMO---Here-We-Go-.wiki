@@ -1,6 +1,9 @@
 [How to Use Ruins to Generate Clean Structures](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#how-to-use-ruins-to-generate-clean-structures)
+
 -[Ruin-Making 101](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#ruin-making-101)
+
 --[Commands](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#commands)
+
 --[Reading the Config](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#reading-the-config)
 
 
