@@ -2,6 +2,7 @@
 * [Ruin-Making 101](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#ruin-making-101)
 * [Commands](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#commands)
 * [Reading the Config](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#reading-the-config)
+
 [Refining Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#refining-ruins)
 * [Command Blocks in Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#command-blocks-in-ruins)
 
