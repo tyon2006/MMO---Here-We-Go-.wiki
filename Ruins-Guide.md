@@ -6,6 +6,7 @@
 
     [Reading the Config](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#reading-the-config)
 
+
 ***
 
 # How to Use Ruins to Generate Clean Structures
