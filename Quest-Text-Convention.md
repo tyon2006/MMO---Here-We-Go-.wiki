@@ -19,7 +19,7 @@ When writing quest content, the following text conventions apply.
 * Avoid using **bold font face**.
 * Color all instances of "MMO - Let's Go" in **green**.
 * Color all mod names in **yellow**.
-* Color all mob names in **red**.
+* Color all mob names and warning text in **red**.
 * Color all biome names in **aqua**.
 * Color all dimension names in **dark_cyan**.
 * Color all item and block names in **blue**.
