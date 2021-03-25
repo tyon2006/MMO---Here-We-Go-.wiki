@@ -21,8 +21,14 @@ When writing quest content, the following text conventions apply.
 * Color all mod names in **yellow**.
 * Color all mob names in **red**.
 * Color all biome names in **aqua**.
-* Color all dimension names in **dark_purple**.
+* Color all dimension names in **dark_cyan**.
 * Color all item and block names in **blue**.
+* Color concepts related to Dwarves and BAWLS in **gold**.
+* Color concepts related to Dragonkin and GRAYCE in **dark_purple**.
+* Color concepts related to Humans and SKILLZ in **red**.
+* Color concepts related to Pech and NURVE in **yellow**.
+* Color concepts related to Kobolds and POYSE in **light_purple**.
+* Color concepts related to Gnomes and GNACK in **dark_red**.
 * Write critical suggestion text in _italic font face_.
 * Write references to quest names in underlined font face.
 
