@@ -11,12 +11,15 @@ The changelog will be ordered as follows:
 H1 - Changelog version number and Title
 
 H2 - Introduction Slogan
+
 Introductory text outlining contents of changelog, no more than 1 paragraph. 
 
 H2 - Featured Updates (name will vary)
+
 A detailed explanation of the featured update contents of most significant note in the update, if applicable. For features that require additional subsections of information, Header 3 font is to be used to break down the subsets into easily-processed segments.
 
 H2 - Changes
+
 Changes need no explicit introduction, but the following categories of changes are valid and to be presented in this order under Header 3 font, with bulleted data:
 
 Content (changes dealing with hiding, suppressing, adding, or removing items and blocks)
@@ -27,4 +30,5 @@ Mod Additions
 Mod Removals
 
 H2 - Bugfixes
+
 Bugfixes also need no explicit introduction, but must be bulleted directly under the heading. If applicable, include the Git Issue number with closed or fixed bugs.
