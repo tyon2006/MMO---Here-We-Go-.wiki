@@ -36,6 +36,8 @@ Mod Additions
 
 Mod Removals
 
+Framework (changes dealing with preparations for future work that are not showcased or may not be immediately experienced in game)
+
 H2 - Bugfixes
 
 Bugfixes also need no explicit introduction, but must be bulleted directly under the heading. If applicable, include the Git Issue number with closed or fixed bugs.
