@@ -7,3 +7,8 @@ This is a list of mods that are only on the client side. This serves as a refere
 * CustomMainMenu
 * DefaultOptions
 * GoGRedux
+* HWYLA
+* InventoryTweaks
+* MouseTweaks
+* Optifine (duh)
+* SoundFilters
