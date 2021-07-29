@@ -1,0 +1,9 @@
+This is a list of mods that are only on the client side. This serves as a reference for which mods should be removed when the server mod list is updated. 
+
+* BetterAnimals (not plus)
+* ChunkAnimator
+* Controlling
+* CraftDumper
+* CustomMainMenu
+* DefaultOptions
+* GoGRedux
