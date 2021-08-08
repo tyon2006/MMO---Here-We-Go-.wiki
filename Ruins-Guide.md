@@ -7,8 +7,6 @@
 * [Command Blocks in Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#command-blocks-in-ruins)
 * [Clean Ruin Embedding](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#clean-ruin-embedding)
 * [Custom Treasure Chests](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#custom-treasure-chests)
-** [Custom Loot Tables](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#custom-loot-tables)
-** [Treasures! 2 Locks and Chests](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#treasures!-2-lock-and-chests)
 
 ***
 
