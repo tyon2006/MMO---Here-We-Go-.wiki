@@ -296,6 +296,9 @@ These rules are hard-coded specialty rules that allow for a few specific advance
 
 **Custom Loot Tables**
 
+**Fixed Loot Contents**
+rule7=0,100,IInventory;minecraft:chest;minecraft:book#{display:{Name:"Proulepf-Auttau"}}#0#7+minecraft:web#1#0#8+minecraft:reeds#8#0#9+minecraft:wheat_seeds#12#0#10+minecraft:pumpkin_seeds#9#0#17+minecraft:sapling#4#4#24-3
+
 **Treasures 2! Locks and Chests**
 
 rule1=0,100,IInventory;treasure2:viking_chest;ChestGenHook:chests/jungle_temple:1
