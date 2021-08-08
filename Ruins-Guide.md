@@ -8,6 +8,7 @@
 * [Clean Ruin Embedding](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#clean-ruin-embedding)
 * [Custom Treasure Chests](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#custom-treasure-chests)
 * [Creating Multi-Structure Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#creating-multi-structure-ruins)
+* [Randomizing Facing-Sensitive Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#randomizing-facing-sensitive-ruins)
 
 ***
 
@@ -302,3 +303,9 @@ rule1=0,100,IInventory;treasure2:viking_chest;ChestGenHook:chests/jungle_temple:
 rule2=0,100,CommandBlock:RUINSTRIGGER /blockdata ~ ~-1 ~ {lockStates: [{lockItem: {id: "treasure2:emerald_lock", Count: 1, Damage: 0}, slot: {face: 4, rotation: 180.0, x: 0.5, index: 0, y: 0.55, z: 0.83}}]}:@
 
 ### Creating Multi-Structure Ruins
+
+rule1=0,100,CommandBlock:RUINSTRIGGER /testruin TP_Tree_GreatGnarledOak ~0 ~0 ~0:@
+
+### Randomizing Facing-Sensitive Ruins
+
+rule1=0,100,CommandBlock:RUINSTRIGGER /testruin TP_Tree_GreatGnarledOak ~0 ~0 ~0:@
