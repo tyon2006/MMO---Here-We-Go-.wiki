@@ -7,6 +7,7 @@
 * [Command Blocks in Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#command-blocks-in-ruins)
 * [Clean Ruin Embedding](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#clean-ruin-embedding)
 * [Custom Treasure Chests](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#custom-treasure-chests)
+* [Creating Multi-Structure Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#creating-multi-structure-ruins)
 
 ***
 
@@ -278,6 +279,10 @@ rule#=[option number starting at 0],[chance to be selected],[block ID and all re
 
 The syntax for the creation of rules can be very complicated. We'll try to cover some of that here.
 
+**Special Rules**
+
+These rules are hard-coded specialty rules that allow for a few specific advanced functions when set. They stand in place of the block definition in a given rule, and still require the option and chance parameters to precede them.
+
 ## Refining Ruins
 
 ### Command Blocks in Ruins
@@ -291,3 +296,7 @@ The syntax for the creation of rules can be very complicated. We'll try to cover
 **Custom Loot Tables**
 
 **Treasures 2! Locks and Chests**
+rule1=0,100,IInventory;treasure2:viking_chest;ChestGenHook:chests/jungle_temple:1
+rule2=0,100,CommandBlock:RUINSTRIGGER /blockdata ~ ~-1 ~ {lockStates: [{lockItem: {id: "treasure2:emerald_lock", Count: 1, Damage: 0}, slot: {face: 4, rotation: 180.0, x: 0.5, index: 0, y: 0.55, z: 0.83}}]}:@
+
+### Creating Multi-Structure Ruins
