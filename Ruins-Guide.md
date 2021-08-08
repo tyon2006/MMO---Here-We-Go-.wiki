@@ -284,6 +284,11 @@ The syntax for the creation of rules can be very complicated. We'll try to cover
 
 These rules are hard-coded specialty rules that allow for a few specific advanced functions when set. They stand in place of the block definition in a given rule, and still require the option and chance parameters to precede them.
 
+**preserveBlock**
+
+The **preserveBlock** rule behaves precisely as its name implies: whatever block was already present in the coordinates where a **preserveBlock** rule is called will remain in place, unchanged, inside the ruin as it is spawned.
+You can use this rule to smoothly embed a ruin into terrain, or allow existing blocks to protrude into a ruin (such as sand in a desert, tree leaves in a forest, and so on). See **Using preserveBlock To Embed Into Terrain** for more information on how to use this rule.
+
 ## Refining Ruins
 
 ### Command Blocks in Ruins
@@ -291,6 +296,8 @@ These rules are hard-coded specialty rules that allow for a few specific advance
 **RUINSTRIGGER**
 
 ### Clean Ruin Embedding
+
+**Using preserveBlock To Embed Into Terrain**
 
 ### Custom Treasure Chests
 
