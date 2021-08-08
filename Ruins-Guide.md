@@ -296,7 +296,9 @@ These rules are hard-coded specialty rules that allow for a few specific advance
 **Custom Loot Tables**
 
 **Treasures 2! Locks and Chests**
+
 rule1=0,100,IInventory;treasure2:viking_chest;ChestGenHook:chests/jungle_temple:1
+
 rule2=0,100,CommandBlock:RUINSTRIGGER /blockdata ~ ~-1 ~ {lockStates: [{lockItem: {id: "treasure2:emerald_lock", Count: 1, Damage: 0}, slot: {face: 4, rotation: 180.0, x: 0.5, index: 0, y: 0.55, z: 0.83}}]}:@
 
 ### Creating Multi-Structure Ruins
