@@ -44,7 +44,7 @@ Quests come in a variety of types as listed below.
 
 ## Quest Lines
 
-Quests are organized into quest lines. There are quest lines of several categories, listed below.
+Quests are organized into quest lines. There are several categories of quest lines, listed below.
 
 - Story
 - Dungeon
