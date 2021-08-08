@@ -39,5 +39,15 @@ Quests come in a variety of types as listed below.
 - Informational
 - Collection
 - Extermination
-- Dungeon
+- Walk-And-Talk
+- Escort
+
+## Quest Lines
+
+Quests are organized into quest lines. There are quest lines of several categories, listed below.
+
 - Story
+- Dungeon
+- Tutorial
+- Exploration
+- Progression
