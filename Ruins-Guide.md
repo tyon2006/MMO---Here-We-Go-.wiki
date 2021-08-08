@@ -47,7 +47,7 @@ You must break a block at the lowest level of any included base plate material t
 
 If you parse a ruin using the same file name as a template already present in the _templateparser_ folder, the old configuration will be completely overwritten by the newly parsed ruin template file.
 
-By default, the base plate material and any air blocks found within the scanned zone will be set to Rule 0 in the template and spawn as air when the ruin is generated.
+By default, the base plate material and any air blocks found within the scanned zone above the base plate will be set to Rule 0 in the template and spawn as air when the ruin is generated.
 
 **/testruin**
 
