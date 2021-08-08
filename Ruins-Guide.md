@@ -21,7 +21,7 @@ For those who are more lexically-oriented, the content of the video will be more
 
 1. Choose your base plate material. 
 
-The layer of blocks which designates the X and Z dimensions of the ruin is referred to as the base plate. A ruin's base plate can be made from any block, but the chosen block will be excluded from the template when parsed. This means you should generally only choose a block which will not be used in the finished ruin. Your base plate, when laid, should be rectangular in shape so as to give you clearer visualization of the area a ruin will affect when spawned. If the base plate is not rectangular, the template parser will complete the template file with a rectangular shape when the command completes.
+The layer of blocks which designates the X and Z dimensions of the ruin is referred to as the base plate. A ruin's base plate can be made from any block, but the chosen block will be excluded from the template when parsed. This means you should generally only choose a block which will not be used in the finished ruin. Your base plate, when laid, should be rectangular in shape so as to give you clearer visualization of the area a ruin will affect when spawned. If the base plate is not rectangular, the template parser will complete the template file with a rectangular shape using the widest X and Y lengths of the structure when the command completes.
 
 2. Build your ruin. 
 
