@@ -25,7 +25,7 @@ The layer of blocks which designates the X and Z dimensions of the ruin is refer
 
 2. Build your ruin. 
 
-On top of the base plate, build whatever you like! You can use any modded blocks, place spawners, and even place blocks with NBT data (more on how to use these later). All blocks that will be saved in the ruin's template file must be connected. You can use more blocks of the same kind as your base plate to connect detached parts of the structure in any way that you like; these extra base plate material blocks will be made into air in the template. Once you're done building you're ruin, you'll be ready to parse it.
+On top of the base plate, build whatever you like! You can use any modded blocks, place spawners, and even place blocks with NBT data (more on how to use these later). All blocks that will be saved in the ruin's template file must be connected. You can use more blocks of the same kind as your base plate to connect detached parts of the structure in any way that you like; these extra base plate material blocks will be made into air in the template. Once you're done building your ruin, you'll be ready to parse it.
 
 3. Use the **/parseruin** command to make your template!
 
