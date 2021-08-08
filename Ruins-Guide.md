@@ -289,6 +289,10 @@ These rules are hard-coded specialty rules that allow for a few specific advance
 The **preserveBlock** rule behaves precisely as its name implies: whatever block was already present in the coordinates where a **preserveBlock** rule is called will remain in place, unchanged, inside the ruin as it is spawned.
 You can use this rule to smoothly embed a ruin into terrain, or allow existing blocks to protrude into a ruin (such as sand in a desert, tree leaves in a forest, and so on). See **Using preserveBlock To Embed Into Terrain** for more information on how to use this rule.
 
+**IInventory**
+
+The **IInventory** rule allows you to spawn any block that features a standard Minecraft IInventory and populate it with items either through explicit (selected and placed items) or implicit (randomly generated) means. Items explicitly added to an inventory with this rule may have any property declared -even NBT data! For more information on how to use this rule, see **Custom Treasure Chests**.
+
 ## Refining Ruins
 
 ### Command Blocks in Ruins
