@@ -282,3 +282,11 @@ The syntax for the creation of rules can be very complicated. We'll try to cover
 ### Command Blocks in Ruins
 
 **RUINSTRIGGER**
+
+### Cleaning Ruin Embedding
+
+### Custom Treasure Chests
+
+**Custom Loot Tables**
+
+**Treasures 2! Locks**
