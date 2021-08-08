@@ -6,6 +6,11 @@
 [Refining Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#refining-ruins)
 * [Command Blocks in Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#command-blocks-in-ruins)
 
+[Clean Ruin Embedding](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#clean-ruin-embedding)
+
+[Custom Treasure Chests](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#custom-treasure-chests)
+* [Custom Loot Tables](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#custom-loot-tables)
+* [Treasures! 2 Locks and Chests](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#treasures!-2-lock-and-chests)
 
 ***
 
@@ -283,10 +288,10 @@ The syntax for the creation of rules can be very complicated. We'll try to cover
 
 **RUINSTRIGGER**
 
-### Cleaning Ruin Embedding
+### Clean Ruin Embedding
 
 ### Custom Treasure Chests
 
 **Custom Loot Tables**
 
-**Treasures 2! Locks**
+**Treasures 2! Locks and Chests**
