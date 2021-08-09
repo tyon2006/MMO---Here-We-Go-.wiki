@@ -280,7 +280,27 @@ rule#=[option number starting at 0],[chance to be selected],[block ID and all re
 
 The syntax for the creation of rules can be very complicated. We'll try to cover some of that here.
 
-**Special Rules**
+#### Rule Parameters
+
+The parameters for rules are divided into three sections: options, weight, and rule expression.
+
+Each rule line can have multiple definitions, each requiring all three paramaters to be defined, with definition sets separated by a colon (;).  In this way, you can create randomized spawns either for individual blocks, chests, or even whole structures. You can also use this function to create randomized wear or damage to a structure by creating a definition for spawning air blocks or the **preserveBlocks** rule.
+
+**Options Parameter**
+
+The options parameter identifies each definition in a rule by sequential number, beginning at 0. The effective maximum number of definitions viable for a rule to have is 100 (ending at 99). This is not due to a hard cap on the options parameter, but instead due to the weight parameter (see below).
+
+**Weight Parameter**
+
+The weight parameter represents a % chance (out of 100) that the given definition will be chosen. The sum of weight values across all definitions in a rule must add up to 100, making this a hard percentile check, not a true weighted list. Thus, a single-definition rule _must_ have a weight parameter of 100.
+
+**Rule Expression Parameter**
+
+The expression is the actual rule itself, which determines the block that spawns in the space the rule is invoked. The simplest expression is a declarative expression, which uses the unlocalized name of the block to be spawned. (Note that many vanilla Minecraft blocks may be called by shorthand names such as "air" and "stone.")
+
+More complex expressions may include defining blocks with metadata (such as stairs with a specific orientation), inventories via the **IInventory** rule, or NBT data. Expressions may also place and program command blocks. In this case, all command data for command blocks must be defined in the rule.
+
+#### Special Rules
 
 These rules are hard-coded specialty rules that allow for a few specific advanced functions when set. They stand in place of the block definition in a given rule, and still require the option and chance parameters to precede them.
 
