@@ -270,7 +270,7 @@ _Notes:_ the % chance to spawn argument must be contained in [] (unlike all othe
 
 This entry may be iterated more than once to specify multiple neighbors.
 
-### Ruin Rules
+## Ruin Rules
 
 The next section of the configuration are the rules. A rule is a substitution value for a given number in the ruin's template file layer layout. Rules dictate the block to be placed, and any relevant properties in lieu of the rule's number directly in the template. The base rule, rule0 is never represented in this rule set and cannot be altered. For reference, **rule0=0,100,mineraft:air** meaning any place there is a 0 in a template's layers, an air block will spawn, replacing any block in world where the ruin is spawned and this rule is applied.
 
@@ -280,7 +280,7 @@ rule#=[option number starting at 0],[chance to be selected],[block ID and all re
 
 The syntax for the creation of rules can be very complicated. We'll try to cover some of that here.
 
-#### Rule Parameters
+### Rule Parameters
 
 The parameters for rules are divided into three sections: options, weight, and rule expression.
 
@@ -300,7 +300,7 @@ The expression is the actual rule itself, which determines the block that spawns
 
 More complex expressions may include defining blocks with metadata (such as stairs with a specific orientation), inventories via the **IInventory** rule, or NBT data. Expressions may also place and program command blocks. In this case, all command data for command blocks must be defined in the rule.
 
-#### Special Rules
+### Special Rules
 
 These rules are hard-coded specialty rules that allow for a few specific advanced functions when set. They stand in place of the block definition in a given rule, and still require the option and chance parameters to precede them.
 
