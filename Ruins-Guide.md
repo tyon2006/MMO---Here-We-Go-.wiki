@@ -10,6 +10,10 @@
 * [Creating Multi-Structure Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#creating-multi-structure-ruins)
 * [Randomizing Facing-Sensitive Ruins](https://github.com/tyon2006/MMO---Here-We-Go-/wiki/Ruins-Guide#randomizing-facing-sensitive-ruins)
 
+
+Bookmark: 
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr
+
 ***
 
 # How to Use Ruins to Generate Clean Structures
