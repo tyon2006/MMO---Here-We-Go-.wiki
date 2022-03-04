@@ -1,2 +1,3 @@
 Mods for Admin work:
-Wiki Zoomer
+* Wiki Zoomer
+* WorldEdit
