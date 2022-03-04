@@ -41,6 +41,7 @@ Quests come in a variety of types as listed below.
 - Extermination
 - Walk-And-Talk
 - Escort
+- Location
 
 ## Quest Lines
 
