@@ -211,7 +211,7 @@ The terrain leveling feature seeks to smooth out the ground around a ruin to imp
 
 Setting this value to 0 disables this feature.
 
-_Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins **for more details.
+_Note:_ it is advised you disable this feature when attempting to generate a clean ruin that blends with the terrain effectively. See **Refining Ruins** for more details.
 
 **leveling_buffer=**
 
@@ -322,13 +322,41 @@ The **IInventory** expression allows you to spawn any block that features a stan
 
 ## Refining Ruins
 
-### Command Blocks in Ruins
-
-**RUINSTRIGGER**
+Here are a series of tips, tricks, and guides for making your ruin really shine.
 
 ### Clean Ruin Embedding
 
+To make ruins spawn flush with the ground, embedded properly in terrain, or otherwise generate "cleanly" a few specific steps must be taken. In almost all cases you should set the following configuration values in the parsed template to the shown values.
+
+**max_leveling=0**
+
+**leveling_buffer=-1**
+
+It is essential that these values be set to prevent awkward "air squares" from being formed around and under the base of the ruin. Instead, focus on including terrain blocks in your ruin build to properly sculpt critical areas such as entrance ways and windows to keep them clear if desired. If these values are left at default, ruins will spawn with cubes of air cut out of the ground and terrain around them extending to 2 blocks of width on all sides and 2 blocks of height above the structure, creating jagged, awkward generation. This is normally default to allow ruins to have an egress of entry in case they spawn against the side of cliffs and hills. But proper use of the **preserveBlock** rule in combination with air blocks eliminates the need for this function in a much more elegant and clean fashion (see Using **preserveBlock** To Embed Into Terrain).
+
+**embed_into_distance=1**
+
+This setting should be at least 1 unless the ruin in question is intentionally raised off of the ground. At setting 0, the ruin will spawn with the bottom-most block layer at Y+1, one block above the ground level on which the ruin has been spawned. Setting this value to 1 will cause the bottom-most block layer to be flush with the ground. However, if your ruin has block layers in it that should extend _below_ the ground, you must set this value to 1 + the number of layers that should be buried.
+
+**WARNING:** Burying layers requires careful planning and liberal use of the **preserveBlock** rule to properly embed the structure!
+
 **Using preserveBlock To Embed Into Terrain**
+
+The **preserveBlock** rule calls on the Minecraft Void Structure block to be placed wherever the rule is called. What this means is that any existing block in the space will remain when the structure is spawned rather than overwritten! This allows careful carving of terrain when combined with air blocks and standard ruin construction. As a rule, any blocks below the structure's floor level that are not part of the structure itself should be identified with the **preserveBlock** rule to cleanly embed the structure. In some cases, a combination of stone, dirt, and **preserveBlock** should be used to properly encase and hide a ruin's embedded structures to prevent caves from exposing the structure from below. 
+You may also use **preserveBlock** _above_ the ground level to create invisible carving of walls to more naturally shape intruding terrain around the structure should the ruin be spawned in uneven terrain such as next to a cliff or hill.
+
+_Defining the blocks for your **preserveBlock** rule:_
+The easiest way to visualize and implement **preserveBlock** during the construction process is to designate a block that is "out of palette" for your design, that is, choose a block you are not using in your construction, preferably a block you would not use in any form of construction so as to keep it consistent for yourself. This will hereby be referred to as the substitution block. Then, once you have completed your structure, to include any buffering blocks (the stone, dirt, and other blocks that would provide supplementary terrain around the structure in case of overhangs or caves beneath), fill in any air blocks within the structure's maximum X- and Z-boundaries with your substitution block from the ground-layer downward (if your ruin extends into the ground). Then, at your discretion, you may choose to "carve" the edges around your structure to create gradual slopes or jagged forms out of the same block.
+
+When doing so, imagine that the substitution block is any soil, stone, or dirt from the natural terrain into which the ruin will embed. Any space this block is placed will retain any existing terrain that otherwise occupies the space, to include liquid blocks. Thus, you are choosing to carve terrain around the structure to it's most extreme possibility -as if the structure were encased in it. In most circumstances, you should only aim to carve halfway up the structure's Y-axis height protruding above ground level. But _all_ of the structure's Y-axis layers below ground level should be entirely encased in these blocks. The easiest method is to use _WorldEdit_ to swap air for the substitution block, and then carve out the interior of your structure thereafter (since it will be filled with the substitution block).
+
+Once you have completed placing all applicable substitution blocks, parse the ruin as normal. Then, in the template itself, seek out the rule that defines the block chosen for substitution and replace the rule with **preserveBlock**.
+_Note:_ Do not forget to set the **max_leveling**, **leveling_buffer**, and **embed_into_distance** parameters at this time!
+
+
+### Command Blocks in Ruins
+
+**RUINSTRIGGER**
 
 ### Custom Treasure Chests
 
