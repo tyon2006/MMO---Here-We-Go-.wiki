@@ -360,6 +360,7 @@ _Note:_ Do not forget to set the **max_leveling**, **leveling_buffer**, and **em
 **RUINSTRIGGER**
 
 ### Custom Treasure Chests
+Treasure chests are regular inventories except they can be locked using locks and keys from Treasure2! Ruin theme should determine the type of chest used and the biome level should determine the lock type in this order: wood, stone, iron, gold, diamond. 
 
 **Custom Loot Tables**
 
@@ -367,6 +368,7 @@ _Note:_ Do not forget to set the **max_leveling**, **leveling_buffer**, and **em
 rule7=0,100,IInventory;minecraft:chest;minecraft:book#{display:{Name:"Proulepf-Auttau"}}#0#7+minecraft:web#1#0#8+minecraft:reeds#8#0#9+minecraft:wheat_seeds#12#0#10+minecraft:pumpkin_seeds#9#0#17+minecraft:sapling#4#4#24-3
 
 **Treasures 2! Locks and Chests**
+This simple ruin spawns a chest and a ruinstrigger block above it. Note the coordinates in the command block that reference the block -1 below. You spawn a chest with an inventory on it, then run a treasure command on the block to lock it. 
 
 rule1=0,100,IInventory;treasure2:viking_chest;ChestGenHook:chests/jungle_temple:1
 
