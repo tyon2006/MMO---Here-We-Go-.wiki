@@ -3,7 +3,7 @@ The mods listed here have had their versions frozen (they will not be updated wi
 # Mods
 * ArchitectureCraft (v3.95) - Latest version (v3.98) causes hard server crash with Secret Rooms when using a chisel on window frames.
 * Nyx (v1.3.0) - Later versions of Nyx add majority content that has been deemed too far outside the modpack vision.
-* Wolf Armor and Storage (v3.4.1.1) - Causes crash on startup, reason unclear.
+* Wolf Armor and Storage (v3.4.1.1) - Causes crash on startup, tracking: https://github.com/dragon-forge/HammerLib/issues/17
 
 # Former Frozen Mods
 * Engineer's Decor - Previous crash resolved in a later update
