@@ -3,3 +3,5 @@ Listed here are mods included in current or previous iterations of the modpack f
 # Mods
 * Wiki Zoomer
 * WorldEdit
+* Effortless Building
+* CraftDumper
